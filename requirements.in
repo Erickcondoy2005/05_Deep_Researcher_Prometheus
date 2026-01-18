@@ -1,0 +1,34 @@
+# Core Async Stack
+aiohttp>=3.9.0
+aiofiles>=23.2.0
+tenacity>=8.2.0
+circuitbreaker>=1.4.0
+
+# Web Automation & Stealth
+playwright>=1.40.0
+httpx>=0.26.0
+fake-useragent>=1.4.0
+
+# PDF Processing
+pypdf>=3.17.0
+pytesseract>=0.3.10
+
+# Language Detection
+lingua-language-detector>=2.0.0
+
+# Data Validation & Processing
+pydantic>=2.5.0
+polars>=0.20.0
+
+# Database
+sqlalchemy>=2.0.0
+aiosqlite>=0.19.0
+
+# Parsing & Scraping
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Configuration & Logging
+python-dotenv>=1.0.0
+structlog>=24.1.0
+rich>=13.7.0

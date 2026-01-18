@@ -1,0 +1,61 @@
+[project]
+name = "prometheus-deep-researcher"
+version = "3.0.0"
+description = "Autonomous Knowledge Acquisition System with Military-Grade Resilience"
+authors = [
+    {name = "Capital Workstation", email = "admin@capitalworkstation.local"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Proprietary"}
+
+dependencies = [
+    "aiohttp>=3.9.0",
+    "aiofiles>=23.2.0",
+    "asyncio>=3.4.3",
+    "tenacity>=8.2.0",
+    "circuitbreaker>=1.4.0",
+    "playwright>=1.40.0",
+    "pypdf>=3.17.0",
+    "pytesseract>=0.3.10",
+    "lingua-language-detector>=2.0.0",
+    "pydantic>=2.5.0",
+    "sqlalchemy>=2.0.0",
+    "aiosqlite>=0.19.0",
+    "httpx>=0.26.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=5.0.0",
+    "fake-useragent>=1.4.0",
+    "python-dotenv>=1.0.0",
+    "structlog>=24.1.0",
+    "rich>=13.7.0",
+    "polars>=0.20.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "pytest-cov>=4.1.0",
+    "ruff>=0.1.9",
+    "mypy>=1.8.0",
+    "pre-commit>=3.6.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "SIM", "RUF"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
